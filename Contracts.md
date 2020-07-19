@@ -62,7 +62,7 @@ Code 200
 ```
 
 ---
-**`POST /api/v1/users/signup`**
+**`POST /api/v1/users/register`**
 
 Body
 ```json
