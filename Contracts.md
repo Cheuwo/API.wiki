@@ -27,8 +27,9 @@ If response code is **not** `200`, error object is returned:
 Code 200
 ```json
   {
+    "id": 0,
     "name": "string",
-    "creator_id": 0,
+    "creator_email": 0,
     "description": "string",
     "rating": 0,
     "price": 0.00
@@ -36,7 +37,7 @@ Code 200
 ```
 
 ---
-**`GET /api/v1/offers/list`**
+**`GET /api/v1/offers`**
 
 Body
 ```json
@@ -51,8 +52,9 @@ Code 200
   {
     "offers": [
       {
+        "id": 0,
         "name": "string",
-        "creator_id": 0,
+        "creator_email": 0,
         "description": "string",
         "rating": 0,
         "price": 0.00
