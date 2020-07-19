@@ -31,11 +31,34 @@ Code 200
     "name": "string",
     "creator_email": 0,
     "description": "string",
-    "rating": 0,
+    "rating": 0.0,
     "price": 0.00
   }
 ```
 
+---
+**`POST /api/v1/offers`**
+
+Body
+```json
+  {
+    "description": "string",
+    "rating": 0.0,
+    "price": 0.00
+  }
+```
+
+Code 201
+```json
+  {
+    "id": 0,
+    "name": "string",
+    "creator_email": 0,
+    "description": "string",
+    "rating": 0.0,
+    "price": 0.00
+  }
+```
 ---
 **`GET /api/v1/offers`**
 
@@ -56,7 +79,7 @@ Code 200
         "name": "string",
         "creator_email": 0,
         "description": "string",
-        "rating": 0,
+        "rating": 0.0,
         "price": 0.00
       }
     ]
