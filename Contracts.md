@@ -29,7 +29,8 @@ Code 200
   {
     "id": 0,
     "name": "string",
-    "creator_email": 0,
+    "address": "string",
+    "creator_email": "string",
     "description": "string",
     "rating": 0.0,
     "price": 0.00
@@ -42,6 +43,8 @@ Code 200
 Body
 ```json
   {
+    "name": "string",
+    "address": "string",
     "description": "string",
     "rating": 0.0,
     "price": 0.00
@@ -53,6 +56,7 @@ Code 201
   {
     "id": 0,
     "name": "string",
+    "address": "string",
     "creator_email": 0,
     "description": "string",
     "rating": 0.0,
@@ -65,7 +69,7 @@ Code 201
 Body
 ```json
 {
-  "count": 0,
+  "count": 10,
   "offset": 0
 }
 ```
@@ -77,6 +81,7 @@ Code 200
       {
         "id": 0,
         "name": "string",
+        "address": "string",
         "creator_email": 0,
         "description": "string",
         "rating": 0.0,
